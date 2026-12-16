@@ -34,7 +34,7 @@ libraryDependencies ++= Seq(
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
   "org.scalatestplus" %% "mockito-4-11" % "3.2.18.0" % Test,
   "uk.gov.nationalarchives" % "da-transform-schemas" % "2.16",
-  "com.amazonaws" % "aws-lambda-java-events" % "3.16.1",
+  "com.amazonaws" % "aws-lambda-java-events" % "3.17.0",
   "org.playframework" %% "play-json" % "3.0.6",
   "io.circe" %% "circe-generic-extras" % "0.14.4",
   "org.apache.httpcomponents" % "httpclient" % "4.5.14"
